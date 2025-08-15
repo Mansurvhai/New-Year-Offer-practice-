@@ -1,0 +1,158 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* header banner style */
+.banner
+{
+    background-image: url(../images/bac.png);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    width: 1320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 40px auto;
+    color: white;
+}
+.banner h4
+{
+    font-size: 32px;
+    font-weight: regular;
+    margin-bottom: 10px;
+}
+.banner h2
+{
+    font-size: 72px;
+    font-weight: black;
+    margin-bottom: 20px;
+}
+
+
+/* offer section style */
+.offer
+{
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    margin: 120px auto;
+    width: 802px;
+    height: 806px;
+}
+
+.offer-title
+{
+    font-size: 88px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #FF0000;
+}
+
+.offer-description-title
+{
+    font-size: 24px;
+    font-weight: medium;
+    margin-bottom: 20px;
+    color: #FF0000;
+}
+.offer-description-sub-title
+{
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #070211;
+}
+
+.offer-img
+{
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Midnight party section style */
+.midnight-party
+{
+    background-image: url(../images/Vectorrr.png);
+    background-size: contain;
+    background-position: center;
+    height: 600px;
+    width: 1320px;
+    display: flex;
+    flex-direction: row;
+    margin: 120px auto;
+
+}
+.midnight-party-item
+{
+  margin: 126px;
+  display: flex;
+  flex-direction: column;
+}
+.midnight-party-title
+{
+    font-size: 64px;
+    font-weight: bold;
+    margin-bottom: 24px;
+    color: white;
+}
+.midnight-party-description
+{
+    font-size: 24px;
+    font-weight: regular;
+    margin-bottom: 20px;
+    color: white;
+}
+.midnight-party-item a
+{
+   color: white;
+   text-decoration: none;
+}
+.midnight-party-img
+{
+    width: 320px;
+    height: 400px;
+
+}
+
+/* place section style */
+.place
+{
+    background-image: linear-gradient( rgba(255, 0, 0, 0.1), #ffffff);
+    padding: 20px;
+    text-align: center;
+    margin: 120px auto;
+    width: 1320px;
+    height: 482px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.info
+{
+    
+    width: 802px;
+    height: 275px;
+    font-size: 32px;
+    font-weight: semi-bold;
+    line-height: 56px;
+} 
+.place-btn
+{
+    background-color: #FF0000;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 48px ;
+}
